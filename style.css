@@ -1,0 +1,154 @@
+body{
+    background-color: rgb(255, 255, 255);
+   box-sizing: border-box;
+}
+ .header{
+    gap: 4rem;
+    display: flex;
+    justify-content: space-around;
+}
+.list{
+    display: flex;
+    gap: 2rem;
+    list-style-type: none;
+    margin-bottom: 2rem;
+}
+.part2{
+display: flex;
+   padding-right: 2rem;
+   
+   align-items: center;
+   
+
+}
+.part2 img{
+  padding-left: 2rem;
+  width: 600px;
+  height: 500px;
+  border-radius: 1.3rem;
+  position: relative;
+bottom: 3rem;
+   background-color: rgb(255, 255, 255);
+}
+.part2-1{
+    position: relative;
+    bottom: 2rem;
+    padding-left: 2rem;
+}
+.top :hover{
+    width: auto;
+    padding: 2rem;
+    align-items: center;
+    background-color:rgb(240, 233, 233);
+    background-color: aliceblue;
+  
+}
+.part3{
+    display: flex;
+     justify-content: space-between;
+     
+}
+.boxtop{
+ display: flex;
+ gap: 2rem;
+ align-items: center;
+
+}
+.box{
+    border: 1px solid black;
+    width: 6rem;
+    height: 7rem;
+  padding: 2rem;
+    align-items: center;
+    border-radius: 1rem;
+}
+.section2-1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+}
+table,tr,tr,td,th{
+ width: 40vw;
+  text-align: center;
+  height: 4rem;
+ border-collapse: collapse;
+
+ border-radius: 2rem;
+}
+.row{
+border: 1px solid rgb(109, 103, 103);
+border-radius:2rem ;
+}
+
+.cardandtable{
+   width: auto;
+background-color:rgb(205, 198, 198);
+}
+.imgcard{
+    width: 40vw;
+    height: 70vh;
+text-align: center;
+margin-right: 3rem;
+border: 1px solid black;
+}
+.top2{
+ display: flex;
+ justify-content: center;
+ padding: 2rem;
+ background-color: ;
+}
+/* islamic acholors */
+.scholors1{
+    display: flex;
+  justify-content: space-between;
+
+}
+
+
+.scholars {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding-top: 3rem;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    border: 1px solid gray;
+    width: 280px;
+    height: 370px;
+}
+
+.scholar_img {
+    width: 170px;
+    border-radius: 50%;
+
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    line-height: 15px;
+    margin-top: 10px;
+    margin-bottom: -8px;
+}
+
+.info p {
+    margin-bottom: -8px;
+    font-size: 13px;
+}
+
+.icons {
+    margin-top: 10px;
+}
+
+#name {
+    font-size: 20px;
+    margin-bottom: 13px;
+}
+
